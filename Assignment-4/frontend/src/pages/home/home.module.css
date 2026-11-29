@@ -1,0 +1,69 @@
+.hero {
+  background: linear-gradient(135deg, var(--green-800), var(--green-600));
+  color: #fff;
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  max-width: 640px;
+}
+
+.hero p {
+  color: #d1fae5;
+  max-width: 640px;
+  margin: 0.75rem 0 0;
+  font-size: 1.05rem;
+}
+
+.heroActions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.stat {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow);
+  color: var(--ink);
+}
+
+.stat:hover {
+  border-color: var(--green-600);
+  text-decoration: none;
+}
+
+.statValue {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--green-700);
+}
+
+.statLabel {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,13 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-weight: 600;
+  flex: 1 1 180px;
+}
+
+.narrow {
+  flex: 0 1 110px;
+}

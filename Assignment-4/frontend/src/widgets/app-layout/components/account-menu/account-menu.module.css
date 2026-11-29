@@ -1,0 +1,35 @@
+.account {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.name {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 500;
+}
+
+.badge {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.badgeAdmin {
+  background: var(--gold);
+}
+
+/* Ghost buttons on the dark top bar */
+.ghost {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.ghost:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
