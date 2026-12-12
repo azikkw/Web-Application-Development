@@ -1,0 +1,31 @@
+.wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.track {
+    flex: 1;
+    height: 0.45rem;
+    border-radius: 999px;
+    background: #e2e8f0;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    border-radius: inherit;
+    background: var(--brand-600);
+    transition: width 0.3s;
+}
+
+.full {
+    background: var(--accent-600);
+}
+
+.label {
+    font-size: 0.82rem;
+    color: var(--muted);
+    white-space: nowrap;
+    font-weight: 600;
+}

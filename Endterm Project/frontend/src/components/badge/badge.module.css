@@ -1,0 +1,50 @@
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.neutral {
+    background: #f1f5f9;
+    color: var(--ink-2);
+}
+
+.success {
+    background: var(--success-bg);
+    color: var(--success);
+}
+
+.warning {
+    background: var(--warning-bg);
+    color: var(--warning);
+}
+
+.danger {
+    background: var(--danger-bg);
+    color: var(--danger);
+}
+
+.info {
+    background: var(--brand-50);
+    color: var(--brand-700);
+}
+
+.football {
+    background: #dcfce7;
+    color: var(--sport-football);
+}
+
+.basketball {
+    background: var(--accent-100);
+    color: var(--sport-basketball);
+}
+
+.volleyball {
+    background: #ede9fe;
+    color: var(--sport-volleyball);
+}

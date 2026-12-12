@@ -1,0 +1,27 @@
+.avatar {
+    display: inline-grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--brand-100);
+    color: var(--brand-900);
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.small {
+    width: 1.9rem;
+    height: 1.9rem;
+    font-size: 0.72rem;
+}
+
+.medium {
+    width: 2.4rem;
+    height: 2.4rem;
+    font-size: 0.85rem;
+}
+
+.large {
+    width: 4rem;
+    height: 4rem;
+    font-size: 1.3rem;
+}

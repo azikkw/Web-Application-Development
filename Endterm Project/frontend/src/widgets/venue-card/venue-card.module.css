@@ -1,0 +1,55 @@
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.1rem;
+    box-shadow: var(--shadow);
+    transition:
+        transform 0.15s,
+        border-color 0.15s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    border-color: var(--brand-100);
+}
+
+.top {
+    display: flex;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+}
+
+.title {
+    font-size: 1.1rem;
+}
+
+.link {
+    color: var(--ink);
+}
+
+.link::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+}
+
+.address {
+    color: var(--ink-2);
+    font-size: 0.9rem;
+}
+
+.games {
+    color: var(--brand-700);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.noGames {
+    color: var(--muted);
+    font-size: 0.9rem;
+}

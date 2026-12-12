@@ -1,0 +1,42 @@
+.back {
+    display: inline-block;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.hero {
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.badges {
+    display: flex;
+    gap: 0.4rem;
+    flex-wrap: wrap;
+}
+
+.title {
+    margin: 0.75rem 0 0.4rem;
+    font-size: 1.8rem;
+}
+
+.address {
+    color: var(--ink-2);
+    margin-bottom: 0.75rem;
+}
+
+.description {
+    white-space: pre-wrap;
+    color: var(--ink-2);
+    background: var(--surface-2);
+    border-radius: var(--radius-sm);
+    padding: 0.9rem 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.actions {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-top: 1.25rem;
+}

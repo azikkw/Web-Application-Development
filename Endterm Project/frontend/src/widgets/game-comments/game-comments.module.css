@@ -1,0 +1,21 @@
+.heading {
+    margin-bottom: 0.9rem;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.formActions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.list {
+    list-style: none;
+    margin: 0 0 0.75rem;
+    padding: 0;
+}

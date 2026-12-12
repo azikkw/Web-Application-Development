@@ -1,0 +1,69 @@
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.topbarInner {
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 0.7rem 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.brand {
+    color: var(--ink);
+    font-weight: 800;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    letter-spacing: -0.01em;
+}
+
+.brand:hover {
+    text-decoration: none;
+}
+
+.logo {
+    width: 30px;
+    height: 30px;
+}
+
+.content {
+    max-width: var(--content-width);
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem 1rem 3.5rem;
+    flex: 1;
+}
+
+.footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    padding: 1.25rem 1rem;
+    border-top: 1px solid var(--line);
+    background: var(--surface);
+}
+
+@media (max-width: 720px) {
+    .topbarInner {
+        gap: 0.75rem;
+    }
+
+    .content {
+        padding-top: 1.25rem;
+    }
+}

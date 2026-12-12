@@ -1,0 +1,101 @@
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    background: linear-gradient(135deg, var(--brand-900), var(--brand-600));
+    color: #fff;
+    border-radius: var(--radius-lg);
+    padding: 2.5rem 2.25rem;
+    margin-bottom: 1.25rem;
+}
+
+.heroText {
+    max-width: 640px;
+}
+
+.hero h1 {
+    font-size: 2.1rem;
+}
+
+.hero p {
+    color: #dbeafe;
+    margin-top: 0.8rem;
+    font-size: 1.05rem;
+}
+
+.heroActions {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.sports {
+    display: flex;
+    gap: 0.75rem;
+    font-size: 3rem;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.1rem 1.25rem;
+    box-shadow: var(--shadow);
+    color: var(--ink);
+}
+
+a.stat:hover {
+    border-color: var(--brand-100);
+    text-decoration: none;
+}
+
+.statValue {
+    font-size: 1.9rem;
+    font-weight: 800;
+    color: var(--brand-700);
+}
+
+.statLabel {
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.guestNote {
+    margin-top: 2rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+}
+
+.guestNote ul {
+    margin: 0.6rem 0 1.1rem;
+    padding-left: 1.2rem;
+    color: var(--ink-2);
+}
+
+@media (max-width: 720px) {
+    .hero {
+        padding: 1.75rem 1.25rem;
+    }
+
+    .hero h1 {
+        font-size: 1.55rem;
+    }
+
+    .sports {
+        display: none;
+    }
+}

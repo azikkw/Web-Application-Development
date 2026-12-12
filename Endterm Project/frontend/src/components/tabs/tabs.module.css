@@ -1,0 +1,29 @@
+.tabs {
+    display: inline-flex;
+    gap: 0.25rem;
+    padding: 0.25rem;
+    background: #e8edf5;
+    border-radius: 10px;
+}
+
+.tab {
+    border: none;
+    background: none;
+    font: inherit;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--ink-2);
+    padding: 0.45rem 0.9rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.tab:hover {
+    color: var(--ink);
+}
+
+.active {
+    background: var(--surface);
+    color: var(--brand-700);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.12);
+}

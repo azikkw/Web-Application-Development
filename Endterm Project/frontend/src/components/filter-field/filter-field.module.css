@@ -1,0 +1,25 @@
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.label {
+    font-size: 0.78rem;
+    color: var(--muted);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.narrow {
+    flex: 0 1 150px;
+}
+
+.normal {
+    flex: 1 1 170px;
+}
+
+.wide {
+    flex: 2 1 260px;
+}

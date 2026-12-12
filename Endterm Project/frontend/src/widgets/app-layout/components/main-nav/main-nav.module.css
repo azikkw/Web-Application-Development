@@ -1,0 +1,31 @@
+.nav {
+    display: flex;
+    gap: 0.2rem;
+    flex: 1;
+    flex-wrap: wrap;
+}
+
+.link {
+    color: var(--ink-2);
+    padding: 0.45rem 0.8rem;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.link:hover {
+    background: var(--surface-2);
+    text-decoration: none;
+}
+
+.active {
+    background: var(--brand-50);
+    color: var(--brand-700);
+}
+
+@media (max-width: 720px) {
+    .nav {
+        order: 3;
+        flex-basis: 100%;
+    }
+}
