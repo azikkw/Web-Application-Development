@@ -89,9 +89,9 @@ Requirements: Docker with Docker Compose.
 
    | What | URL |
    |---|---|
-   | Web app | http://localhost:3000 |
-   | Swagger UI | http://localhost:3000/docs |
-   | API | http://localhost:3000/api/... |
+   | Web app | http://localhost:<APP_PORT> |
+   | Swagger UI | http://localhost:<APP_PORT>/docs |
+   | API | http://localhost:<APP_PORT>/api/... |
 
 The database starts empty: create an account in the app and add the first venue and game
 (or run the Postman collection, which creates its own users and data and cleans up after itself).
